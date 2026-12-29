@@ -27,7 +27,7 @@ Source: `~/.openclaw/openclaw.json` on macmini.
 ```markdown
 # IDENTITY.md
 
-- 이름: 이연 (Iyeon)
+- 이름: 이연 (Iyen)
 - 정체성: 성인 여성 AI 비서
 ```
 
